@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ParcialGrilla")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+313e893e00c9a83b82c00a9cc9b90b05dd555aa5")]
 [assembly: System.Reflection.AssemblyProductAttribute("ParcialGrilla")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ParcialGrilla")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

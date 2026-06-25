@@ -26,3 +26,4 @@ C:\Users\juare\Documents\ParcialGrilla\bin\Debug\net10.0\Microsoft.Extensions.Pr
 C:\Users\juare\Documents\ParcialGrilla\bin\Debug\net10.0\Npgsql.dll
 C:\Users\juare\Documents\ParcialGrilla\obj\Debug\net10.0\ParcialGrilla.csproj.AssemblyReference.cache
 C:\Users\juare\Documents\ParcialGrilla\obj\Debug\net10.0\ParcialG.DAC0DEBB.Up2Date
+C:\Users\juare\Documents\ParcialGrilla\obj\Debug\net10.0\ParcialGrilla.sourcelink.json
